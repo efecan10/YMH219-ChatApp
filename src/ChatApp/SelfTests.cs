@@ -2,7 +2,7 @@ namespace Homework;
 
 public static class SelfTests
 {
-    public const string Summary = "Real loopback TCP: two clients, Unicode messages, server sender identity, disconnect, port conflict and refusal.";
+    public const string Summary = "Real loopback TCP: two clients, Unicode messages, server sender identity, disconnect, message length and port conflict.";
     public static async Task Run()
     {
         await using var server = new ChatServer(); server.Start(0);
