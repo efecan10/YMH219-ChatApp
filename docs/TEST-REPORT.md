@@ -8,7 +8,7 @@ Release derlemesi: 0 hata, 0 uyarı.
 
 ```text
 PASS
-Real loopback TCP: two clients, Unicode messages, server sender identity, disconnect, port conflict and refusal.
+Real loopback TCP: two clients, Unicode messages, server sender identity, disconnect, message length and port conflict.
 ```
 
 ## Görsel kontrol
